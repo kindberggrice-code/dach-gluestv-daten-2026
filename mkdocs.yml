@@ -1,0 +1,34 @@
+site_name: DACH-GlüStV-Daten 2026
+site_url: https://dach-gluestv-daten-2026.readthedocs.io/de/latest/
+site_description: >-
+  Offene technische Dokumentation, normierte CSV/JSON-Datensätze und
+  reproduzierbare Python-CLI-Werkzeuge zu OASIS (§ 8b GlüStV 2021), LUGAS
+  (§§ 6c, 6h GlüStV), Datenschutz (§ 23 GlüStV, § 37a BDSG) und
+  Zweitlotterien (§ 4 GlüStV, EuGH C-440/23).
+site_author: Markus Lindner (Independent Researcher)
+copyright: MIT-Lizenz 2026 Markus Lindner — Sachliche Rechts- und Technikdokumentation (keine Rechtsberatung)
+repo_url: https://github.com/kindberggrice-code/dach-gluestv-daten-2026
+repo_name: kindberggrice-code/dach-gluestv-daten-2026
+docs_dir: rtd_docs
+
+theme:
+  name: readthedocs
+  locale: de
+  highlightjs: true
+  navigation_depth: 3
+  collapse_navigation: false
+
+nav:
+  - Überblick & Schnellstart: index.md
+  - LUGAS-System & 1.000-€-Limit: lugas-system.md
+  - OASIS-Schutzfristen & SCHUFA: oasis-schutzfristen.md
+  - DACH-Vergleich & Zweitlotterien: dach-zweitlotterien-verjaehrung.md
+  - Datensätze, DOI & Quellen: datensaetze-quellen.md
+
+markdown_extensions:
+  - tables
+  - fenced_code
+  - admonition
+  - def_list
+  - toc:
+      permalink: true
