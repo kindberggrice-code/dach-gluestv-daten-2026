@@ -1,0 +1,84 @@
+{
+  "schema_version": "2026.12",
+  "dataset_title": "DACH-Aufsichtsregister Glücksspiel- und Zahlungsregulierung 2026",
+  "license": "MIT",
+  "updated_at": "2026-12-18",
+  "authorities": [
+    {
+      "id": "ggl-halle",
+      "country": "DE",
+      "name": "Gemeinsame Glücksspielbehörde der Länder (GGL)",
+      "city": "Halle (Saale)",
+      "competence": [
+        "LUGAS-Limitdatei (§ 6c GlüStV 2021)",
+        "LUGAS-Aktivitätsdatei (5-Minuten-Regel)",
+        "Amtliche Whitelist erlaubter Online-Anbieter",
+        "Aufsicht über länderübergreifendes Online-Glücksspiel"
+      ],
+      "legal_basis": "GlüStV 2021 (§§ 6c, 9, 27a ff.)",
+      "official_url": "https://www.gluecksspiel-behoerde.de/"
+    },
+    {
+      "id": "rp-darmstadt",
+      "country": "DE",
+      "name": "Regierungspräsidium Darmstadt — Zentralstelle OASIS",
+      "city": "Darmstadt",
+      "competence": [
+        "Führung der bundesweiten Sperrdatei OASIS (§ 8, § 23 GlüStV 2021)",
+        "Bearbeitung von Anträgen auf Aufhebung von Selbst- und Fremdsperren (§ 8b GlüStV)",
+        "Geldwäscheaufsicht im hessischen Zuständigkeitsbereich"
+      ],
+      "legal_basis": "GlüStV 2021 (§§ 8, 8a, 8b, 23)",
+      "official_url": "https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis"
+    },
+    {
+      "id": "bafin",
+      "country": "DE",
+      "name": "Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)",
+      "city": "Bonn / Frankfurt am Main",
+      "competence": [
+        "Banken- und Zahlungsdiensteaufsicht (ZAG / KWG)",
+        "Verbraucherbeschwerden bei Kontosperren und Zahlungsverkehrsstörungen",
+        "Aufsicht über geldwäscherechtliche Pflichten von Kreditinstituten (GwG)"
+      ],
+      "legal_basis": "GwG, ZAG, KWG, FinDAG",
+      "official_url": "https://www.bafin.de/DE/Verbraucher/BeschwerdenStreitschlichtung/beschwerdenstreitschlichtung_node.html"
+    },
+    {
+      "id": "fiu-zoll",
+      "country": "DE",
+      "name": "Zentralstelle für Finanztransaktionsuntersuchungen (FIU)",
+      "city": "Köln / Dresden (Generalzolldirektion)",
+      "competence": [
+        "Entgegennahme und Analyse von Verdachtsmeldungen (§ 43 GwG)",
+        "Stillhalte- und Untersagungsbefugnisse binnen 3 Werktagen (§ 46 GwG)"
+      ],
+      "legal_basis": "§§ 27 ff., 43, 46, 47 GwG",
+      "official_url": "https://www.zoll.de/DE/FIU/fiu_node.html"
+    },
+    {
+      "id": "esbk-ch",
+      "country": "CH",
+      "name": "Eidgenössische Spielbankenkommission (ESBK)",
+      "city": "Bern",
+      "competence": [
+        "Aufsicht über terrestrische und Online-Spielbanken in der Schweiz",
+        "Überwachung der Spielsperr- und Sozialkonzeptpflichten (Art. 80–81 BGS)"
+      ],
+      "legal_basis": "Bundesgesetz über Geldspiele (BGS)",
+      "official_url": "https://www.esbk.admin.ch/de"
+    },
+    {
+      "id": "bmf-at",
+      "country": "AT",
+      "name": "Bundesministerium für Finanzen (BMF) — Glücksspielaufsicht",
+      "city": "Wien",
+      "competence": [
+        "Konzessionsaufsicht über Lotterien und Spielbanken nach dem österreichischen GSpG",
+        "Spielerschutzstandards und Vollzug der Glücksspielabgaben"
+      ],
+      "legal_basis": "Österreichisches Glücksspielgesetz (GSpG)",
+      "official_url": "https://www.bmf.gv.at/themen/gluecksspiel-spielerschutz/gluecksspiel-in-oesterreich.html"
+    }
+  ]
+}
