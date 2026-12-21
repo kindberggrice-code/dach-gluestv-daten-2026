@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kindberggrice-code.github.io/dach-gluestv-daten-2026/sitemap.xml
