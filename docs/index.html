@@ -16,12 +16,12 @@
     "url": "https://kindberggrice-code.github.io/dach-gluestv-daten-2026/",
     "license": "https://opensource.org/licenses/MIT",
     "inLanguage": "de",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-29",
     "creator": {
       "@type": "Person",
       "name": "Markus Lindner"
     },
-    "keywords": ["GlüStV 2021", "OASIS", "LUGAS", "§ 6c GlüStV", "§ 8b GlüStV", "BGB Fristen", "DACH Regulierung"]
+    "keywords": ["GlüStV 2021", "OASIS", "OASIS Störung", "LUGAS", "LUGAS Reset 2027", "§ 6c GlüStV", "§ 8b GlüStV", "BGB Fristen", "Verjährung 2027", "DACH Regulierung"]
   }
   </script>
   <style>
@@ -194,7 +194,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="kicker">Open Data &amp; RegTech Repository · MIT License · Stand 2026</div>
+      <div class="kicker">Open Data &amp; RegTech Repository · MIT License · v1.1 (Stand 29.12.2026 / Ausblick 2027)</div>
       <h1>DACH-GlüStV-Daten 2026: Schutzfristen, LUGAS-Limits und Aufsichtsregister</h1>
       <p>Offenes Forschungs- und Dokumentationsprojekt zur systematischen Abbildung gesetzlicher Sperr- und Schutzfristen (§§ 6c, 8a, 8b GlüStV 2021, §§ 187–193 BGB, Art. 80–81 BGS, GSpG) mit strukturierten CSV/JSON-Datensätzen und reproduzierbaren Python-CLI-Werkzeugen.</p>
     </div>
@@ -275,16 +275,18 @@ python scripts/lugas_limit_analyzer.py --limit 1000</code></pre>
     </section>
 
     <section>
-      <h2>2. Vertiefende Fachdokumentation &amp; Verfahrensleitfäden (DACH 2026)</h2>
-      <p>Die technischen Modellparameter dieses Repositories stützen sich auf öffentlich zugängliche juristisch-technische Fachanalysen zu Schnittstellenstörungen, Schutzfristen und Antragsverfahren im deutschsprachigen Raum:</p>
+      <h2>2. Vertiefende Fachdokumentation &amp; Verfahrensleitfäden (DACH 2026/2027)</h2>
+      <p>Die technischen Modellparameter dieses Repositories stützen sich auf öffentlich zugängliche juristisch-technische Fachanalysen zu Schnittstellenstörungen, Schutzfristen und Antragsverfahren im deutschsprachigen Raum (inkl. Update zum Jahreswechsel 2026/2027):</p>
       <ul>
-        <li><span class="tag">LUGAS</span> <a href="https://spielerrecht.org/sperrsysteme/lugas-stoerung-fehler/">Technische Dokumentation zu LUGAS-Störungen und 5-Minuten-Wartezeit (§ 6c GlüStV)</a> — Systematik typischer Aktivitätsdatei-Blockaden, Session-Hänger und Fehlerprotokollierung.</li>
-        <li><span class="tag">OASIS</span> <a href="https://spielerrecht.org/sperrsysteme/oasis-aufheben-dauer/">Verfahrensübersicht zu OASIS-Schutzfristen und Antrag beim RP Darmstadt (§ 8b GlüStV)</a> — Ablauf von Mindestsperrdauer, Antragstellung und gesetzlicher Schutzfrist.</li>
-        <li><span class="tag">Limit</span> <a href="https://spielerrecht.org/sperrsysteme/lugas-limit/">Regulatorische Übersicht zum monatlichen 1.000-€-Einzahlungslimit</a> — Anbieterübergreifende Limitdatei, 7-Tage-Wartefrist bei Erhöhungen und Leistungsfähigkeitsprüfung.</li>
-        <li><span class="tag">PDF</span> <a href="https://spielerrecht.org/downloads/oasis-aufhebung-muster-2026.pdf">Strukturierte Mustervorlage für den Aufhebungsantrag nach § 8b GlüStV (PDF)</a> — Formulargerüst zur geordneten Antragstellung beim Regierungspräsidium Darmstadt.</li>
-        <li><span class="tag">Datenschutz</span> <a href="https://spielerrecht.org/sperrsysteme/oasis-sperre-schufa/">Übersicht zu OASIS &amp; SCHUFA (§ 23 GlüStV, § 37a BDSG)</a> — Rechtliche Trennung von staatlichem Sperrregister und privaten Wirtschaftsauskunfteien.</li>
-        <li><span class="tag">EuGH</span> <a href="https://spielerrecht.org/anbieter/lottohelden-lottoland-geld-zurueck/">Fachanalyse zu Zweitlotterien (§ 4 GlüStV) und Verjährung nach EuGH C-440/23</a> — Abgrenzung von Zweitlotterien und GGL-lizenzierten Spielvermittlungen.</li>
-        <li><span class="tag">Portal</span> <a href="https://spielerrecht.org/">Spielerrecht.org — Unabhängiges DACH-Dokumentationsportal</a> — Gesamtkatalog zu GlüStV 2021, GwG, BGB und Art. 15 DSGVO.</li>
+        <li><span class="tag">OASIS Ausfall</span> <a href="https://spielerrecht.org/sperrsysteme/oasis-stoerung-ausfall/">OASIS-Störung &amp; Systemausfall (§ 8 Abs. 3 GlüStV) auf Spielerrecht.org</a>: Fail-Closed-Verhalten bei bundesweiten Schnittstellenausfällen, Wartungsfenstern und DDoS-Belastungen der zentralen Sperrdatei beim RP Darmstadt.</li>
+        <li><span class="tag">2027 Update</span> <a href="https://spielerrecht.org/aktuelles/lugas-jahreswechsel-monatsreset-verjaehrung-2027/">Jahreswechsel-Analyse 2027 zu LUGAS-Reset und Verjährung (Spielerrecht.org)</a>: Kalendermonatsreset am 01.01.2027 (00:00 MEZ), 7-Tage-Schutzfrist nach § 6c GlüStV, Verjährung 2027 nach §§ 195, 199 Abs. 4 und § 852 BGB sowie BGH-Verhandlungstermine I ZR 216/25 und I ZR 78/25 (28.01.2027) im Kontext von EuGH C-530/24.</li>
+        <li><span class="tag">LUGAS</span> <a href="https://spielerrecht.org/sperrsysteme/lugas-stoerung-fehler/">Technische Dokumentation zu LUGAS-Störungen und 5-Minuten-Wartezeit (§ 6c GlüStV)</a>: Systematik typischer Aktivitätsdatei-Blockaden, Session-Hänger und Fehlerprotokollierung.</li>
+        <li><span class="tag">OASIS</span> <a href="https://spielerrecht.org/sperrsysteme/oasis-aufheben-dauer/">Verfahrensübersicht zu OASIS-Schutzfristen und Antrag beim RP Darmstadt (§ 8b GlüStV)</a>: Ablauf von Mindestsperrdauer, Antragstellung und gesetzlicher Schutzfrist.</li>
+        <li><span class="tag">Limit</span> <a href="https://spielerrecht.org/sperrsysteme/lugas-limit/">Regulatorische Übersicht zum monatlichen 1.000-€-Einzahlungslimit</a>: Anbieterübergreifende Limitdatei, 7-Tage-Wartefrist bei Erhöhungen und Leistungsfähigkeitsprüfung.</li>
+        <li><span class="tag">PDF 2027</span> <a href="https://spielerrecht.org/downloads/oasis-aufhebung-muster-2027.pdf">Aktualisierte Mustervorlage 2027 für den Aufhebungsantrag nach § 8b GlüStV (PDF)</a> (ergänzend zur Archivfassung <a href="https://spielerrecht.org/downloads/oasis-aufhebung-muster-2026.pdf">Muster 2026 PDF</a>): Formulargerüst zur geordneten Antragstellung beim Regierungspräsidium Darmstadt.</li>
+        <li><span class="tag">Datenschutz</span> <a href="https://spielerrecht.org/sperrsysteme/oasis-sperre-schufa/">Übersicht zu OASIS &amp; SCHUFA (§ 23 GlüStV, § 37a BDSG)</a>: Rechtliche Trennung von staatlichem Sperrregister und privaten Wirtschaftsauskunfteien.</li>
+        <li><span class="tag">EuGH</span> <a href="https://spielerrecht.org/anbieter/lottohelden-lottoland-geld-zurueck/">Fachanalyse zu Zweitlotterien (§ 4 GlüStV) und Verjährung nach EuGH C-440/23</a>: Abgrenzung von Zweitlotterien und GGL-lizenzierten Spielvermittlungen.</li>
+        <li><span class="tag">Portal</span> <a href="https://spielerrecht.org/">Spielerrecht.org (Unabhängiges DACH-Dokumentationsportal)</a>: Gesamtkatalog zu GlüStV 2021, GwG, BGB und Art. 15 DSGVO.</li>
       </ul>
     </section>
 
@@ -292,26 +294,31 @@ python scripts/lugas_limit_analyzer.py --limit 1000</code></pre>
       <h2>3. Amtliche Gesetzes- und Behördenquellen</h2>
       <p>Für verbindliche Rechtsauskünfte, amtliche Whitelists und formelle Anträge gelten ausschließlich die Veröffentlichungen der zuständigen Behörden und Gesetzgeber:</p>
       <ul>
-        <li><a href="https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis">Regierungspräsidium Darmstadt — Zentralstelle Spielersperrsystem OASIS</a></li>
-        <li><a href="https://www.gluecksspiel-behoerde.de/">Gemeinsame Glücksspielbehörde der Länder (GGL) — Amtliche Aufsicht &amp; Whitelist</a></li>
-        <li><a href="https://www.gesetze-bayern.de/">Bayern.Recht — Volltext des Glücksspielstaatsvertrags 2021 (GlüStV 2021)</a></li>
-        <li><a href="https://www.gesetze-im-internet.de/bgb/">Bundesministerium der Justiz — Bürgerliches Gesetzbuch (BGB §§ 187–193 Fristenberechnung)</a></li>
+        <li><a href="https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis">Regierungspräsidium Darmstadt: Zentralstelle Spielersperrsystem OASIS</a></li>
+        <li><a href="https://www.gluecksspiel-behoerde.de/">Gemeinsame Glücksspielbehörde der Länder (GGL): Amtliche Aufsicht &amp; Whitelist</a></li>
+        <li><a href="https://www.gesetze-bayern.de/">Bayern.Recht: Volltext des Glücksspielstaatsvertrags 2021 (GlüStV 2021)</a></li>
+        <li><a href="https://www.gesetze-im-internet.de/bgb/__195.html">Bundesministerium der Justiz: §§ 195, 199 BGB (Regelmäßige Verjährungsfrist)</a></li>
+        <li><a href="https://www.gesetze-im-internet.de/bgb/">Bundesministerium der Justiz: Bürgerliches Gesetzbuch (BGB §§ 187–193 Fristenberechnung)</a></li>
       </ul>
     </section>
 
     <section>
-      <h2>4. Replikationsdatensätze &amp; Weiterführende Primärquellen</h2>
-      <p>Dieses Open-Data-Projekt verknüpft ergänzende wissenschaftliche Datensätze, Working Papers und öffentlich archivierte Rechtsdokumentationen aus dem Jahr 2026:</p>
+      <h2>4. Replikationsdatensätze &amp; Weiterführende Primärquellen (v1.1)</h2>
+      <p>Dieses Open-Data-Projekt verknüpft ergänzende wissenschaftliche Datensätze, Working Papers und öffentlich archivierte Rechtsdokumentationen (Stand Ende Dezember 2026):</p>
       <ul>
-        <li><strong>Figshare DOI (Einsatzsteuer &amp; RTP 2026):</strong> <a href="https://doi.org/10.6084/m9.figshare.35305861">Empirische Modellierung der Einsatzsteuer (§ 40 RennwLottG) und RTP-Abweichung — DOI 10.6084/m9.figshare.35305861</a></li>
-        <li><strong>Figshare DOI (DACH-Schutzfristen 2026):</strong> <a href="https://doi.org/10.6084/m9.figshare.35348128.v1">Verwaltungsrechtliche Schutzfristen, Mindestsperrdauer und Aufhebungsverfahren im DACH-Raum — DOI 10.6084/m9.figshare.35348128.v1</a></li>
-        <li><strong>Figshare DOI (Zweitlotterien &amp; Verjährung 2026):</strong> <a href="https://doi.org/10.6084/m9.figshare.35449867.v1">Zivilrechtliche Rückabwicklung, Zweitlotterien (§ 4 Abs. 4 GlüStV) und Verjährungsmodellierung nach EuGH C-440/23 — DOI 10.6084/m9.figshare.35449867.v1</a></li>
+        <li><strong>Figshare DOI #4 (DACH-Regulierung 2027, 20 Szenarien DE/AT/CH):</strong> <a href="https://doi.org/10.6084/m9.figshare.35509534.v1">DACH-Regulierung 2027: Vergleichende Modellierung zu BGS (Schweiz), GSpG (Österreich) und GlüStV 2021 (Deutschland) (DOI 10.6084/m9.figshare.35509534.v1)</a></li>
+        <li><strong>Figshare DOI #3 (Zweitlotterien &amp; Verjährung 2026):</strong> <a href="https://doi.org/10.6084/m9.figshare.35449867.v1">Zivilrechtliche Rückabwicklung, Zweitlotterien (§ 4 Abs. 4 GlüStV) und Verjährungsmodellierung nach EuGH C-440/23 (DOI 10.6084/m9.figshare.35449867.v1)</a></li>
+        <li><strong>Figshare DOI #2 (DACH-Schutzfristen 2026):</strong> <a href="https://doi.org/10.6084/m9.figshare.35348128.v1">Verwaltungsrechtliche Schutzfristen, Mindestsperrdauer und Aufhebungsverfahren im DACH-Raum (DOI 10.6084/m9.figshare.35348128.v1)</a></li>
+        <li><strong>Figshare DOI #1 (Einsatzsteuer &amp; RTP 2026):</strong> <a href="https://doi.org/10.6084/m9.figshare.35305861">Empirische Modellierung der Einsatzsteuer (§ 40 RennwLottG) und RTP-Abweichung (DOI 10.6084/m9.figshare.35305861)</a></li>
         <li><strong>Academia.edu Working Paper (GwG / KYC / BGB):</strong> <a href="https://www.academia.edu/184299029/Working_Paper_2026_Geldw%C3%A4schepr%C3%A4vention_10_15_43_47_GwG_KYC_Auszahlungsfristen_6b_Gl%C3%BCStV_und_Verzugsrechte_286_288_BGB_im_europ%C3%A4ischen_Zahlungsverkehr">Working Paper 2026: Geldwäscheprävention (§§ 10, 15, 43–47 GwG), KYC-Auszahlungsfristen (§ 6b GlüStV) und Verzugsrechte (§§ 286, 288 BGB)</a></li>
-        <li><strong>Presse- und Verfahrensmeldung (.de):</strong> <a href="https://www.fair-news.de/3840572/oasis-spielersperre-aufheben-2026-fristen-nach-%c2%a7-8b-gluestv-und-antrag-beim-rp-darmstadt">OASIS-Spielersperre aufheben 2026: Fristen nach § 8b GlüStV und Antrag beim RP Darmstadt (fair-news.de)</a></li>
+        <li><strong>Pressemeldung Jahreswechsel 2026/2027 (.de):</strong> <a href="https://www.fair-news.de/3841830/jahreswechsel-2026-2027-im-sportwetten-und-limitrecht-lugas-monatsgrenze-verifizierung-und-kundenrechte">Jahreswechsel 2026/2027 im Sportwetten- und Limitrecht: LUGAS-Monatsgrenze und Kundenrechte (fair-news.de)</a></li>
+        <li><strong>Presse- und Verfahrensmeldung OASIS (.de):</strong> <a href="https://www.fair-news.de/3840572/oasis-spielersperre-aufheben-2026-fristen-nach-%c2%a7-8b-gluestv-und-antrag-beim-rp-darmstadt">OASIS-Spielersperre aufheben 2026: Fristen nach § 8b GlüStV und Antrag beim RP Darmstadt (fair-news.de)</a></li>
+        <li><strong>Fachmitteilung Österreich &amp; KYC 2027 (.de):</strong> <a href="https://www.portalderwirtschaft.de/politik-recht-gesellschaft/421776/glcksspielrecht-sterreich-sportwetten-verifizierung-2027-ogh-linie-kontoprfungen-und-art-15-dsgvo.html">Glücksspielrecht Österreich &amp; Sportwetten-Verifizierung 2027 (PortalDerWirtschaft.de #421776)</a></li>
+        <li><strong>Fachmitteilung GwG &amp; Kontosperrung (.de):</strong> <a href="https://www.business-presse.de/de/press/271795/Kontosperrung-nach-Auslands%C3%BCberweisung-2026-Source-of-Funds.-Source-of-Wealth-und-K%C3%BCndigungsfristen-nach-675h-BGB.html">Kontosperrung nach Auslandsüberweisung 2026: Source of Funds &amp; § 675h BGB (business-presse.de)</a></li>
         <li><strong>Datenschutz- &amp; SCHUFA-Dossier:</strong> <a href="https://kindberggrice.bigcartel.com/product/oasis-schufa-2026-datenschutz-23-gl%C3%BCstv-37a-bdsg-fristen-8b-gl%C3%BCstv">OASIS &amp; SCHUFA 2026: Datenschutzrechtliche Trennung nach § 23 GlüStV und § 37a BDSG</a></li>
         <li><strong>LUGAS- &amp; Spielhallen-Dossier:</strong> <a href="https://kindberggrice.bigcartel.com/product/lugas-aktivit%C3%A4tsdatei-1000-limit-2026-st%C3%B6rungen-6h-gl%C3%BCstv-merkur-sperre">LUGAS-Aktivitätsdatei, 1.000-€-Limit &amp; terrestrische Sperrprüfung (§§ 6c, 6h, 8 GlüStV)</a></li>
         <li><strong>Technische Schnittstellendokumentation:</strong> <a href="https://markus-lindner-docs.gitbook.io/lugas-technik-2026/">LUGAS-Technik-Handbuch 2026: Limit- und Aktivitätsdatei im Überblick (GitBook)</a></li>
-        <li><strong>Fachmitteilung LUGAS &amp; Sperrprüfung (.de):</strong> <a href="https://www.portalderwirtschaft.de/pressemitteilung/politik-recht-gesellschaft/421502/lugas-aktivittsdatei-bundesweite-spielersperren-2026-verbraucherrechte-bei-technischen-strungen-6c-glstv-und-terrestrischer-ausweispflicht-8-glstv.html">LUGAS-Aktivitätsdatei &amp; bundesweite Spielersperren 2026 (PortalDerWirtschaft.de #421502)</a></li>
+        <li><strong>Read the Docs Referenz:</strong> <a href="https://dach-gluestv-daten-2026.readthedocs.io/de/latest/">Mehrseitige MkDocs-Referenz auf Read the Docs (de/latest)</a></li>
       </ul>
     </section>
   </main>
