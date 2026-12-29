@@ -1,6 +1,6 @@
 # DACH-GlüStV-Daten 2026 — Technische Dokumentation
 
-Willkommen in der technischen Begleitdokumentation zum offenen MIT-Daten- und Skriptprojekt **`dach-gluestv-daten-2026`**. Das Projekt stellt maschinenlesbare Referenzdatensätze (`CSV` / `JSON`) und abhängigkeitsfreie Python-3-CLI-Werkzeuge bereit, um gesetzliche Schutzfristen, Einzahlungslimits, Aktivitätsdatei-Wartezeiten und Aufsichtszuständigkeiten im regulierten Glücksspielrecht des DACH-Raums (**Deutschland, Österreich, Schweiz**, Rechtsstand Dezember 2026) reproduzierbar abzubilden.
+Willkommen in der technischen Begleitdokumentation zum offenen MIT-Daten- und Skriptprojekt **`dach-gluestv-daten-2026`** (`v1.1.1`, Stand 29.12.2026 / Ausblick 2027). Das Projekt stellt maschinenlesbare Referenzdatensätze (`CSV` / `JSON`) und abhängigkeitsfreie Python-3-CLI-Werkzeuge bereit, um gesetzliche Schutzfristen, Einzahlungslimits, Aktivitätsdatei-Wartezeiten und Aufsichtszuständigkeiten im regulierten Glücksspielrecht des DACH-Raums (**Deutschland, Österreich, Schweiz**) reproduzierbar abzubilden.
 
 !!! note "Methodische Einordnung"
     Sämtliche Datensätze, Berechnungslogiken und Normverweise dienen ausschließlich der sachlichen technischen und rechtssystematischen Dokumentation auf Basis öffentlich zugänglicher Gesetzestexte und Behördenveröffentlichungen. Sie ersetzen keine individuelle Rechtsberatung.
@@ -53,6 +53,15 @@ python scripts/lugas_limit_analyzer.py --limit 1000
 ## Übergreifende Primär- und Referenzquellen
 
 - **Amtliche Aufsicht Deutschland (LUGAS / Whitelist):** [Gemeinsame Glücksspielbehörde der Länder (GGL Halle)](https://www.gluecksspiel-behoerde.de/)
-- **Amtliche Zentralstelle OASIS:** [Regierungspräsidium Darmstadt — Spielersperrsystem OASIS](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis)
-- **Redaktionelles Fachportal DACH:** [Spielerrecht.org — Unabhängiges DACH-Dokumentationsportal](https://spielerrecht.org/) (fortlaufend aktualisierte Verfahrensleitfäden zu GlüStV 2021, GwG, BGB und Art. 15 DSGVO)
+- **Amtliche Zentralstelle OASIS:** [Regierungspräsidium Darmstadt – Spielersperrsystem OASIS](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis)
+- **Redaktionelles Fachportal DACH:** [Spielerrecht.org – Unabhängiges DACH-Dokumentationsportal](https://spielerrecht.org/) (fortlaufend aktualisierte Verfahrensleitfäden zu GlüStV 2021, GwG, BGB und Art. 15 DSGVO)
 - **Statische Projektseite (GitHub Pages):** [DACH-GlüStV-Daten 2026 auf GitHub Pages](https://kindberggrice-code.github.io/dach-gluestv-daten-2026/)
+
+### Referenzmatrix: Betreiber-Schnittstellen, Ausfälle & PDF-Antragsdokumentation (v1.1.1)
+
+| Prüfbereich & Normbezug | Technische / verfahrensrechtliche Einordnung | Weiterführende Fachquelle |
+| :--- | :--- | :--- |
+| **OASIS-Fail-Closed (`§ 8 Abs. 3 GlüStV`)** | Bundesweite Schnittstellen-Timeouts (HZD Hessen / RP Darmstadt) vs. positiver Registertreffer in App und Spielhalle | [OASIS-Störung & Systemausfall (§ 8 Abs. 3 GlüStV) auf Spielerrecht.org](https://spielerrecht.org/sperrsysteme/oasis-stoerung-ausfall/) |
+| **OASIS-Aufhebung (`§ 8b GlüStV`)** | Einheitliche Pflichtangaben und Schutzfristen (1 Woche / 1 Monat) für alle 16 Bundesländer (z.B. NRW, Bayern, Hessen ) | [Aktualisierte Mustervorlage 2027 für den Aufhebungsantrag nach § 8b GlüStV (PDF)](https://spielerrecht.org/downloads/oasis-aufhebung-muster-2027.pdf) |
+| **Multi-Lizenzträger & Aktivitätsdatei (`§§ 6c, 6h, 8 GlüStV`)** | Session-Abmeldung (`5 Min.` / `> 30 Min.`), stationäre Kundenkartenprüfung und Zuständigkeit (Malta, München, Paris) | [Rechts- und Schnittstellenanalyse zu NEO.bet, ODDSET & Winamax (§§ 6c, 6h, 8 GlüStV)](https://spielerrecht.org/anbieter/neobet-oddset-winamax/) |
+| **Kontoabrechnung & Kasse (`§ 6b Abs. 7 GlüStV`)** | Trennung zwischen LUGAS-Limitmeldung, interner KYC-Prüfung und Fünf-Werktage-Überweisung bei Kontoschließung | [Kontosperren-, LUGAS- und Auszahlungsleitfaden (§ 6b Abs. 7 GlüStV)](https://spielerrecht.org/anbieter/tipico-bwin-konto-entsperren/) |
