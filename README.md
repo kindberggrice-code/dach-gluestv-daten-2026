@@ -1,6 +1,6 @@
 # DACH-GlüStV-Daten 2026: Offener Datensatz & Python-Fristenrechner (OASIS, LUGAS, BGS, GSpG)
 
-Offenes, reproduzierbares Daten- und Skriptprojekt zur vergleichenden Analyse gesetzlicher Schutzfristen, Mindestsperrdauern, Einzahlungslimits und Aufsichtszuständigkeiten im regulierten Glücksspielrecht des DACH-Raums (**Deutschland, Österreich, Schweiz**, v1.1 Stand 29.12.2026 / Ausblick 2027).
+Offenes, reproduzierbares Daten- und Skriptprojekt zur vergleichenden Analyse gesetzlicher Schutzfristen, Mindestsperrdauern, Einzahlungslimits und Aufsichtszuständigkeiten im regulierten Glücksspielrecht des DACH-Raums (**Deutschland, Österreich, Schweiz**, v1.1.1 Stand 29.12.2026 / Ausblick 2027).
 
 > **Lizenz:** MIT (`LICENSE`) · **Projektseite (GitHub Pages):** `https://kindberggrice-code.github.io/dach-gluestv-daten-2026/` · **MkDocs-Referenz (Read the Docs):** `https://dach-gluestv-daten-2026.readthedocs.io/de/latest/`
 
@@ -56,6 +56,8 @@ python scripts/lugas_limit_analyzer.py --limit 1000
 - [Verfahrensübersicht zu OASIS-Schutzfristen und Antrag beim RP Darmstadt (§ 8b GlüStV)](https://spielerrecht.org/sperrsysteme/oasis-aufheben-dauer/)
 - [Regulatorische Übersicht zum monatlichen 1.000-€-Einzahlungslimit](https://spielerrecht.org/sperrsysteme/lugas-limit/)
 - [Aktualisierte Mustervorlage 2027 für den Aufhebungsantrag nach § 8b GlüStV (PDF)](https://spielerrecht.org/downloads/oasis-aufhebung-muster-2027.pdf)
+- [Rechts- und Schnittstellenanalyse zu NEO.bet, ODDSET & Winamax (§§ 6c, 6h, 8 GlüStV)](https://spielerrecht.org/anbieter/neobet-oddset-winamax/)
+- [Kontosperren-, LUGAS- und Auszahlungsleitfaden (§ 6b Abs. 7 GlüStV)](https://spielerrecht.org/anbieter/tipico-bwin-konto-entsperren/)
 - [Übersicht zu OASIS & SCHUFA (§ 23 GlüStV, § 37a BDSG)](https://spielerrecht.org/sperrsysteme/oasis-sperre-schufa/)
 - [Fachanalyse zu Zweitlotterien (§ 4 GlüStV) und EuGH C-440/23](https://spielerrecht.org/anbieter/lottohelden-lottoland-geld-zurueck/)
 - [Spielerrecht.org: Unabhängiges DACH-Dokumentationsportal](https://spielerrecht.org/)
