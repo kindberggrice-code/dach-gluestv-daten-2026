@@ -23,17 +23,20 @@ Im deutschen Glücksspielrecht ist technisch und rechtlich strikt zwischen zwei 
 
 Für die zivilrechtliche Rückabwicklung solcher Zahlungen spielen `§ 134 BGB` (Nichtigkeit bei Verstoß gegen ein gesetzliches Verbot), `§ 812 Abs. 1 Satz 1 Alt. 1 BGB` (ungerechtfertigte Bereicherung), die Verjährungsberechnung nach `§§ 195, 199 BGB` sowie das Unionsrechtsverfahren **EuGH `C-440/23`** (Dienstleistungsfreiheit nach `Art. 56 AEUV` im Verhältnis zu nationalen Erlaubnisvorbehalten) zusammen. Zur geordneten Beweissicherung der Ein- und Auszahlungslisten vor einer rechtlichen Bewertung dient das unentgeltliche Auskunftsrecht nach `Art. 15 DSGVO` (erste Datenkopie kostenlos, Regelfrist 1 Monat nach `Art. 12 Abs. 3 DSGVO`; erzeugt für sich genommen noch keinen Zahlungsverzug nach `§ 286 BGB`).
 
-Vertiefende Fall- und Normanalysen zu beiden Rechtskreisen finden sich in folgenden Fachdokumentationen:
+Vertiefende Fall- und Normanalysen zu beiden Rechtskreisen (inkl. Ausblick 2027 mit den BGH-Verhandlungsterminen `I ZR 216/25` und `I ZR 78/25` am `28.01.2027`, dem Vorabentscheidungsverfahren `EuGH C-530/24` sowie der Abgrenzung von `§§ 195, 199 Abs. 4 BGB` und `§ 852 BGB`) finden sich in folgenden Fachdokumentationen:
 
+- [Verjährung 2027 und BGH-Termine (I ZR 216/25) auf Spielerrecht.org](https://spielerrecht.org/aktuelles/lugas-jahreswechsel-monatsreset-verjaehrung-2027/)
 - [Fachanalyse zu Zweitlotterien (§ 4 GlüStV), GGL-Whitelist und EuGH C-440/23 auf Spielerrecht.org](https://spielerrecht.org/anbieter/lottohelden-lottoland-geld-zurueck/)
 - [Rechtsvergleich zur österreichischen GSpG-Konzessionslage und OGH-Praxis auf Spielerrecht.org](https://spielerrecht.org/at/online-casino-geld-zurueck-oesterreich/)
-- [Spielerrecht.org — DACH-Verbraucherportal für Glücksspiel- und Zahlungsrecht](https://spielerrecht.org/)
+- [Spielerrecht.org: DACH-Verbraucherportal für Glücksspiel- und Zahlungsrecht](https://spielerrecht.org/)
 
 ---
 
 ## Amtliche Quellen & Rechtsprechungsregister (Co-Citations)
 
 - [EUR-Lex — EuGH-Rechtssache C-440/23](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A62023CJ0440)
+- [Bundesamt für Justiz — §§ 195, 199 BGB (Regelmäßige Verjährungsfrist)](https://www.gesetze-im-internet.de/bgb/__195.html)
+- [Bundesamt für Justiz — § 852 BGB (Restschadensersatzanspruch)](https://www.gesetze-im-internet.de/bgb/__852.html)
 - [GGL — Amtliche Whitelist der erlaubten Glücksspielanbieter](https://www.gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist)
 - [BMF Österreich — Glücksspiel und Spielerschutz](https://www.bmf.gv.at/themen/gluecksspiel-spielerschutz/gluecksspiel-in-oesterreich.html)
 - [ESBK Schweiz — Eidgenössische Spielbankenkommission](https://www.esbk.admin.ch/de)

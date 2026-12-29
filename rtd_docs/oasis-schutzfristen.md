@@ -27,7 +27,13 @@ python scripts/oasis_fristen_rechner.py \
 
 Das Skript berechnet mittels `add_months()` (analog `§ 188 Abs. 2 BGB`) und `adjust_bgb_193()` sowohl das früheste zulässige Antragsdatum als auch den frühesten rechnerischen Entsperrtermin.
 
-Eine praxisorientierte Gesamtdarstellung der Antragsformalia, typischer Rückfragen bei unvollständigen Nachweisen und der tatsächlichen Bearbeitungszeiten findet sich in der [Verfahrensübersicht zu OASIS-Schutzfristen und Antrag beim RP Darmstadt (§ 8b GlüStV) auf Spielerrecht.org](https://spielerrecht.org/sperrsysteme/oasis-aufheben-dauer/). Für eine strukturierte Zusammenstellung der Pflichtangaben steht zudem die [Mustervorlage für den OASIS-Aufhebungsantrag nach § 8b GlüStV (PDF)](https://spielerrecht.org/downloads/oasis-aufhebung-muster-2026.pdf) bereit.
+Eine praxisorientierte Gesamtdarstellung der Antragsformalia, typischer Rückfragen bei unvollständigen Nachweisen und der tatsächlichen Bearbeitungszeiten findet sich in der [Verfahrensübersicht zu OASIS-Schutzfristen und Antrag beim RP Darmstadt (§ 8b GlüStV) auf Spielerrecht.org](https://spielerrecht.org/sperrsysteme/oasis-aufheben-dauer/). Für eine strukturierte Zusammenstellung der Pflichtangaben steht zudem die [aktualisierte Mustervorlage 2027 für den OASIS-Aufhebungsantrag nach § 8b GlüStV (PDF)](https://spielerrecht.org/downloads/oasis-aufhebung-muster-2027.pdf) (sowie die Archivfassung [Muster 2026 PDF](https://spielerrecht.org/downloads/oasis-aufhebung-muster-2026.pdf)) bereit.
+
+---
+
+## Technische Störungen, Ausfälle und Fail-Closed-Sperrabgleich (§ 8 Abs. 3 GlüStV)
+
+Da angeschlossene Spielhallen, Wettbüros und lizenzierte Online-Anbieter nach `§ 8 Abs. 3 GlüStV 2021` vor jeder Spielteilnahme eine erfolgreiche Statusabfrage gegen die Zentraldatei des [Regierungspräsidiums Darmstadt](https://rp-darmstadt.hessen.de/sicherheit-und-kommunales/gluecksspiel/spielersperrsystem-oasis) durchführen müssen, führt ein zentraler Serverausfall (z.B. durch Wartungsfenster, Zertifikatswechsel oder Überlastung / DDoS-Spitzen) systembedingt zu einer **Fail-Closed-Blockade** auch für nicht gesperrte Personen. Eine laufend aktualisierte technische Einordnung zu Fehlerbildern, Ausfallzeiten und Notfallabläufen bündelt der Leitfaden [OASIS Sperrsystem Störung aktuell](https://spielerrecht.org/sperrsysteme/oasis-stoerung-ausfall/).
 
 ---
 

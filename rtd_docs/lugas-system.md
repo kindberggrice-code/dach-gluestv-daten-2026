@@ -20,6 +20,10 @@ Im Produktivbetrieb erlaubter Anbieter treten regelmäßig Zustandsabweichungen 
 
 Für detaillierte Fehlerbilder, praxisnahe Störungsdiagnosen und die rechtliche Abgrenzung von Zahlungsvormerkungen verweist das Projekt auf die fortlaufend gepflegte [Technische Dokumentation zu LUGAS-Störungen und 5-Minuten-Wartezeit (§§ 6c, 6h GlüStV) auf Spielerrecht.org](https://spielerrecht.org/sperrsysteme/lugas-stoerung-fehler/) sowie auf die [Regulatorische Übersicht zum monatlichen 1.000-€-Einzahlungslimit (§ 6c GlüStV)](https://spielerrecht.org/sperrsysteme/lugas-limit/).
 
+### Jahreswechsel 2026/2027: Kalendermonatsreset und 7-Tage-Schutzfrist
+
+Das zentrale Einzahlungslimit setzt sich technisch nicht rollierend nach 30 Tagen zurück, sondern strikt am **1. Kalendertag um 00:00 Uhr MEZ** (am Jahreswechsel also am `01.01.2027, 00:00 Uhr`). Limiterhöhungen, die erst zwischen den Feiertagen (etwa am `29.12.2026`) beantragt werden, unterliegen weiter der vollen 7-Tage-Frist nach `§ 6c Abs. 1 Satz 5 GlüStV 2021` und greifen erst ab `06.01.2027`. Eine detaillierte Auswertung der Stichtage zum Jahreswechsel sowie der parallel laufenden BGB-Verjährungsregeln dokumentiert der Beitrag [LUGAS-Monatsreset zum Jahreswechsel 2027 und Verjährungsfristen (§§ 195, 199 BGB)](https://spielerrecht.org/aktuelles/lugas-jahreswechsel-monatsreset-verjaehrung-2027/).
+
 ---
 
 ## API- und CLI-Referenz: `scripts/lugas_limit_analyzer.py`
